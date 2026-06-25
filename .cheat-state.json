@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4",
+  "skill_version": "1.0.0",
+  "rubric_version": "v0",
+  "content_form": "other",
+  "typical_duration_seconds": 240,
+  "target_publish_cadence_days": 7,
+  "rubric_form_mismatch": true,
+  "benchmark_status": "imported",
+  "benchmark_name": "爱喝的Dory",
+  "benchmark_sample_count": 3,
+  "baseline_plays": null,
+  "calibration_samples": 11,
+  "data_collection": "adapter",
+  "pool_status": "none",
+  "data_layer": "markdown",
+  "hooks_installed": true,
+  "enabled_trend_sources": [
+    "manual-paste"
+  ],
+  "enabled_perf_adapters": [
+    "bilibili-stat"
+  ],
+  "last_bump_at": null,
+  "last_bump_self_audited": false,
+  "last_published_at": null,
+  "last_published_file": null,
+  "last_retro_at": null,
+  "last_trends_run_at": null,
+  "last_trends_added_count": 0,
+  "last_prediction_self_scored": false,
+  "last_self_scored_at": null,
+  "consecutive_directional_errors": [],
+  "pending_retros": [],
+  "shoots": [],
+  "in_progress_session": {
+    "type": "prediction",
+    "file": "predictions/2026-06-18_7117227fd711_27_changsha_state_owned_day.md",
+    "video_folder": "videos/2026-06-18_7117227fd711_27_changsha_state_owned_day/",
+    "started_at": "2026-06-18T00:29:36+08:00",
+    "rubric_version": "v0"
+  },
+  "initialized_at": "2026-06-17T23:30:00+08:00"
+}

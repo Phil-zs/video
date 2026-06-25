@@ -1,0 +1,33 @@
+# cheat-on-content safety ignores
+
+# Account credentials and API secrets. Never commit these.
+.auth/
+.auth-xhs/
+.cheat-secrets.json
+
+# Local cache, generated hook copies, adapter debug output.
+.cheat-cache/
+.cheat-hooks/
+.debug/
+
+# Claude Code local settings may contain machine-specific paths.
+.claude/
+
+# Python adapter/tooling artifacts.
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+
+# OS/editor/temp files.
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.log
